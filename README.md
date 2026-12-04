@@ -1,20 +1,22 @@
 # Hi, I'm Mi Sakib
 
-**Creative Content Executive at Bright Brain AI LTD** — AI-powered marketing, social media, design and video for Al Quran Institute and AI products.
+**Creative Content Executive at Bright Brain AI LTD** — graphic design, video editing and social media content for Al Quran Institute, using AI tools in my workflow.
 
 ## About me
 - 🎨 Graphic designer with 7 years of experience in corporate & social media ads design
-- 🤖 Working with AI tools for marketing, content production and automation
-- 📈 Social media growth, SEO and paid advertising (Facebook, YouTube, Google)
 - 🎬 Video editing and content production for educational channels
+- 🤖 Working with AI tools for design, content production and automation
+- 📱 Social media content creation
 - 🕌 Islamic Studies & Arabic graduate (M.A.) — fluent in Bangla and Arabic, working English
+- 📈 Additional area I'm learning: marketing — SEO, social media growth and advertising
+- 📄 Documentation work
 
 ## What I do
-- Social media marketing & organic growth
-- Ad creatives & graphic design (Adobe Illustrator, Photoshop)
+- Graphic design & ad creatives (Adobe Illustrator, Photoshop)
 - Video editing (Filmora) & content production
-- SEO, keyword & backlink research
-- AI-powered marketing workflows & automation (n8n)
+- Social media content creation
+- AI tools & automation workflows (n8n)
+- Documentation
 
 ## Tools & skills
 Adobe Illustrator • Adobe Photoshop • Filmora • n8n • VS Code • HTML5 • CSS • JSON
