@@ -1,4 +1,4 @@
-# Hi, I'm MD. Muzahidul Islam Sakib
+# Hi, I'm Mi Sakib
 
 **Creative Content Executive at Bright Brain AI LTD** — AI-powered marketing, social media, design and video for Al Quran Institute and AI products.
 
