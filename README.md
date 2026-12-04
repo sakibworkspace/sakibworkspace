@@ -10,6 +10,7 @@
 - 🕌 Islamic Studies & Arabic graduate (M.A.) — fluent in Bangla and Arabic, working English
 - 📈 Additional area I'm learning: marketing — SEO, social media growth and advertising
 - 📄 Documentation work
+- 💻 Basic coding knowledge — I build websites through vibe coding (AI-assisted development)
 
 ## What I do
 - Graphic design & ad creatives (Adobe Illustrator, Photoshop)
@@ -17,6 +18,7 @@
 - Social media content creation
 - AI tools & automation workflows (n8n)
 - Documentation
+- Website building with vibe coding (AI-assisted development)
 
 ## Tools & skills
 Adobe Illustrator • Adobe Photoshop • Filmora • n8n • VS Code • HTML5 • CSS • JSON
